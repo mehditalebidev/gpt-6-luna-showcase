@@ -1,0 +1,3 @@
+# Wordwell build prompt
+
+Create a finished, single-file word association explorer with the feel of a letterpress word atlas. The user starts with a seeded word map, searches a word, follows related terms as a breadcrumb trail, and saves or shares the path. Use the keyless Datamuse API for live associations and a built-in sample network whenever a request fails, with a clear `Sample / Simulated data` status. Keep all data and persistence in the browser; use the localStorage prefix `gpt-6-luna:wordwell:`. Provide a compact Mehdi Talebi header and GPT-6 Luna credit footer. Use natural English, keyboard-accessible controls, responsive touch layouts, reduced-motion support, and no CDN or service worker.

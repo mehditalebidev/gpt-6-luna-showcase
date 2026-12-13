@@ -1,0 +1,3 @@
+# Delta Keeper build prompt
+
+Create a finished, English-language turn-based estuary strategy game. The player protects a floodplain through five escalating storms with a limited choice of marsh restoration, levees, and channels. Simulate runoff through a graph of cells, make every intervention and consequence legible, and include a win/loss report, restart, keyboard and touch support, persistent best score, and responsive reduced-motion styling. Use a hand-painted field-map identity, static single-file HTML, no external dependencies, and namespace local storage under `gpt-6-luna:delta-keeper:`.

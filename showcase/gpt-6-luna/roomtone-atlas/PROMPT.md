@@ -1,0 +1,3 @@
+# Roomtone Atlas — reusable build prompt
+
+Create a polished, single-file browser sound observatory for everyday listening. Use a dark phosphor instrument-panel visual language with a useful animated synthetic spectrum on first load. Support optional live `getUserMedia` analysis through Web Audio `AnalyserNode`, clear denial and unavailable-device fallbacks, a real-time spectrum and level trace, local field notes, pause/resume, and a downloadable visual sound card. No audio should be recorded or transmitted. Keep all functionality client-side, defer `AudioContext` until an explicit microphone gesture, use only static relative assets, make controls accessible and responsive, respect reduced motion, and namespace persistence as `gpt-6-luna:roomtone-atlas:*`.

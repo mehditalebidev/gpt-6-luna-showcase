@@ -1,0 +1,3 @@
+# Rain Check
+
+Build a single-file outdoor forecast planner with a field-almanac visual language: blue-pencil annotations, cloud stamps, folded paper tabs, and restrained color. The first screen must immediately recommend a two-hour window, then let users change the place, activity, and day. Compare rain probability, temperature, and wind; clearly mark bundled fallback as “Sample / Simulated data.” Keep fetched weather and location lookups keyless and CORS-friendly. Use only inline CSS/JS and browser APIs, no CDN, keys, or service worker. Support 390px mobile, keyboard, reduced motion, namespaced local persistence, and shareable URL state. Footer: “Built with GPT-6 Luna · mehditalebi.dev”.

@@ -1,0 +1,33 @@
+{
+  "name": "gpt-6-luna-delta-keeper",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-15",
+  "workers_dev": true,
+  "rules": [
+    {
+      "type": "Text",
+      "globs": [
+        "**/*.html"
+      ],
+      "fallthrough": false
+    }
+  ],
+  "routes": [
+    {
+      "pattern": "mehditalebi.dev/showcase/gpt-6-luna/delta-keeper",
+      "zone_name": "mehditalebi.dev"
+    },
+    {
+      "pattern": "www.mehditalebi.dev/showcase/gpt-6-luna/delta-keeper",
+      "zone_name": "mehditalebi.dev"
+    },
+    {
+      "pattern": "mehditalebi.dev/showcase/gpt-6-luna/delta-keeper/*",
+      "zone_name": "mehditalebi.dev"
+    },
+    {
+      "pattern": "www.mehditalebi.dev/showcase/gpt-6-luna/delta-keeper/*",
+      "zone_name": "mehditalebi.dev"
+    }
+  ]
+}
