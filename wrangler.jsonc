@@ -10,10 +10,5 @@
       "fallthrough": false
     }
   ],
-  "routes": [
-    { "pattern": "mehditalebi.dev/showcase/gpt-6-luna", "zone_name": "mehditalebi.dev" },
-    { "pattern": "mehditalebi.dev/showcase/gpt-6-luna/", "zone_name": "mehditalebi.dev" },
-    { "pattern": "www.mehditalebi.dev/showcase/gpt-6-luna", "zone_name": "mehditalebi.dev" },
-    { "pattern": "www.mehditalebi.dev/showcase/gpt-6-luna/", "zone_name": "mehditalebi.dev" }
-  ]
+  "routes": []
 }
