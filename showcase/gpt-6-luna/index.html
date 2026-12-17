@@ -1,37 +1,177 @@
 <!doctype html>
 <html lang="en">
 <head>
-<link rel="icon" href="data:,">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#eee9df">
-<title>Ten small experiments · GPT-6 Luna</title>
-<meta name="description" content="Ten original tools, instruments, field guides, and games by Mehdi Talebi, built with GPT-6 Luna.">
-<style>
-*{box-sizing:border-box} :root{color-scheme:light;--paper:#eee9df;--ink:#17201f;--muted:#69716e;--line:#c8c8bc;--red:#c64e38;--green:#316353;--blue:#355c82;--gold:#a77832} body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.45 Georgia,"Times New Roman",serif} a{color:inherit;text-decoration:none} a:focus-visible{outline:3px solid var(--red);outline-offset:4px} .wrap{width:min(1360px,calc(100% - 56px));margin:auto} header,footer{display:flex;align-items:center;justify-content:space-between;gap:18px;font:12px/1.2 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)} header{height:62px;border-bottom:1px solid var(--line)} header a{color:var(--ink)} header b{font-weight:500;color:var(--green)} .hero{display:grid;grid-template-columns:1fr minmax(210px,300px);align-items:end;gap:30px;padding:58px 0 42px} .eyebrow{font:11px/1.4 ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--red)} h1{font-size:clamp(54px,9vw,126px);font-weight:400;line-height:.84;letter-spacing:-.075em;margin:12px 0 0;max-width:920px} h1 em{font-weight:400;color:var(--green)} .hero-note{font-size:17px;color:var(--muted);max-width:290px;margin:0 0 3px} .hero-note strong{display:block;color:var(--ink);font-size:22px;font-weight:400;margin-bottom:8px} .rule{height:1px;background:var(--ink);opacity:.7} .grid-head{display:flex;align-items:center;justify-content:space-between;padding:15px 0 12px;color:var(--muted);font:11px ui-monospace,monospace;text-transform:uppercase;letter-spacing:.09em} .grid-head b{font-weight:500;color:var(--ink)} .projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--line);border-left:1px solid var(--line)} .card{min-height:238px;position:relative;padding:22px 24px 24px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);display:flex;flex-direction:column;overflow:hidden;background:transparent;transition:background .22s} .card:hover{background:#f8f4ec} .cardtop{display:flex;align-items:center;justify-content:space-between;gap:12px;font:10px ui-monospace,monospace;letter-spacing:.09em;text-transform:uppercase;color:var(--muted)} .num{color:var(--red)} .domain{padding:5px 8px;border:1px solid var(--line);border-radius:20px} .motif{position:absolute;right:24px;top:64px;width:78px;height:68px;opacity:.8} .motif svg{width:100%;height:100%;overflow:visible} .card h2{font-size:clamp(27px,3vw,42px);line-height:1;letter-spacing:-.045em;font-weight:400;margin:35px 90px 10px 0} .card p{font-size:15px;color:var(--muted);margin:0;max-width:410px} .open{margin-top:auto;padding-top:24px;display:flex;justify-content:space-between;align-items:center;gap:16px;font:11px ui-monospace,monospace;text-transform:uppercase;letter-spacing:.07em;color:var(--green)} .open span:last-child{font-size:20px;transition:transform .18s}.card:hover .open span:last-child{transform:translate(3px,-3px)} footer{height:68px;margin-top:28px;border-top:1px solid var(--line);text-transform:none;letter-spacing:0;font:12px ui-monospace,monospace} footer b{font-weight:400;color:var(--ink)} footer a:hover{color:var(--red)}
-@media(max-width:720px){.wrap{width:calc(100% - 36px)}header{height:56px;font-size:10px}.hero{grid-template-columns:1fr;gap:20px;padding:42px 0 28px}h1{font-size:clamp(50px,14vw,92px)}.hero-note{max-width:430px;font-size:15px}.hero-note strong{font-size:19px}.projects{grid-template-columns:1fr}.card{min-height:210px;padding:18px 19px 20px}.card h2{font-size:34px;margin-top:30px}.motif{right:18px;top:59px;width:66px;height:60px}.grid-head{font-size:9px}footer{height:auto;min-height:64px;flex-wrap:wrap;padding:16px 0;font-size:10px}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GPT 6 Luna · Showcase · Mehdi Talebi</title>
+  <meta name="description" content="Ten projects built with GPT 6 Luna, including a sound analyzer, a pocket animation studio and three games.">
+  <meta name="theme-color" content="#302340">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://mehditalebi.dev/showcase/gpt-6-luna/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mehditalebi.dev/showcase/gpt-6-luna/">
+  <meta property="og:title" content="GPT 6 Luna · Showcase · Mehdi Talebi">
+  <meta property="og:description" content="Ten projects built with GPT 6 Luna, including a sound analyzer, a pocket animation studio and three games.">
+  <meta property="og:image" content="https://mehditalebi.dev/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script src="/site.js"></script>
+  <link rel="stylesheet" href="/style.css">
 </head>
 <body>
-<header class="wrap"><a href="https://mehditalebi.dev/">← mehditalebi.dev</a><b>Built with GPT-6 Luna</b><span>Collection 01 · 10 projects</span></header>
-<main class="wrap">
-<section class="hero"><div><div class="eyebrow">A small cabinet of curiosities</div><h1>Ten small<br><em>experiments.</em></h1></div><p class="hero-note"><strong>Choose a thread.</strong>Listen to an ordinary room, follow a word downstream, or give a wetland one more chance before the storm.</p></section>
-<div class="rule"></div>
-<div class="grid-head"><b>Field notes · tools · games</b><span>01 — 10</span></div>
-<section class="projects" aria-label="Ten interactive projects">
-<a class="card" href="./roomtone-atlas/"><div class="cardtop"><span class="num">01 / Instrument</span><span class="domain">Acoustics</span></div><div class="motif" aria-hidden="true"><svg viewBox="0 0 80 68" fill="none"><path d="M2 36h10l5-17 7 34 8-44 8 52 8-40 7 30 7-22 5 7h11" stroke="#316353" stroke-width="2"/><path d="M0 58h80M0 10h80" stroke="#c8c8bc"/></svg></div><h2>Roomtone Atlas</h2><p>Read the frequency fingerprint of a room or everyday sound.</p><div class="open"><span>Try the sample signal</span><span>↗</span></div></a>
-<a class="card" href="./mothlight/"><div class="cardtop"><span class="num">02 / Field guide</span><span class="domain">Wildlife</span></div><div class="motif" aria-hidden="true"><svg viewBox="0 0 80 68" fill="none"><path d="M39 54V23m0 22C26 43 18 34 18 25c11 0 19 5 21 17Zm0-10c2-13 12-20 23-19-2 12-10 18-23 21Zm-8 22h17" stroke="#a77832" stroke-width="1.7" stroke-linecap="round"/><circle cx="40" cy="22" r="3" fill="#c64e38"/></svg></div><h2>Mothlight</h2><p>Browse shared field sightings and keep a list of wild neighbors.</p><div class="open"><span>Explore the field notes</span><span>↗</span></div></a>
-<a class="card" href="./wordwell/"><div class="cardtop"><span class="num">03 / Word walk</span><span class="domain">Language</span></div><div class="motif" aria-hidden="true"><svg viewBox="0 0 80 68" fill="none"><path d="M39 34 15 13m24 21 27-16M39 34 17 56m22-22 29 22" stroke="#355c82"/><rect x="28" y="23" width="22" height="22" rx="2" fill="#355c82"/><circle cx="15" cy="13" r="5" fill="#eee9df" stroke="#355c82"/><circle cx="66" cy="18" r="5" fill="#eee9df" stroke="#355c82"/><circle cx="17" cy="56" r="5" fill="#eee9df" stroke="#355c82"/><circle cx="68" cy="56" r="5" fill="#eee9df" stroke="#355c82"/></svg></div><h2>Wordwell</h2><p>Follow an unexpected association from one word to the next.</p><div class="open"><span>Start with “river”</span><span>↗</span></div></a>
-<a class="card" href="./leaf-press/"><div class="cardtop"><span class="num">04 / Studio</span><span class="domain">Botany</span></div><div class="motif" aria-hidden="true"><svg viewBox="0 0 80 68" fill="none"><path d="M39 58c1-18 2-36 1-49m0 30C22 39 15 29 17 18c13 2 21 9 23 21m0-7c4-15 14-21 26-18-3 13-12 20-26 22M21 57h38" stroke="#316353" stroke-width="1.6" stroke-linecap="round"/><path d="M18 61h44" stroke="#c64e38"/></svg></div><h2>Leaf Press</h2><p>Turn a walk photograph into an annotated specimen card, entirely in your browser.</p><div class="open"><span>Press the sample leaf</span><span>↗</span></div></a>
-<a class="card" href="./rain-check/"><div class="cardtop"><span class="num">05 / Planner</span><span class="domain">Weather</span></div><div class="motif" aria-hidden="true"><svg viewBox="0 0 80 68" fill="none"><path d="M16 43c0-7 6-12 13-12 2-9 10-14 19-12 8 1 13 7 14 15 7-1 13 4 13 10s-5 10-12 10H29c-8 0-13-4-13-11Z" stroke="#355c82" stroke-width="1.7"/><path d="m31 54-4 9m18-9-4 9m18-9-4 9" stroke="#355c82" stroke-width="2"/></svg></div><h2>Rain Check</h2><p>Find a clear two-hour spell for the plan you have in mind.</p><div class="open"><span>Choose an activity window</span><span>↗</span></div></a>
-<a class="card" href="./pocket-flipbook/"><div class="cardtop"><span class="num">06 / Studio</span><span class="domain">Animation</span></div><div class="motif" aria-hidden="true"><svg viewBox="0 0 80 68" fill="none"><rect x="14" y="9" width="40" height="46" rx="2" stroke="#355c82"/><rect x="20" y="14" width="40" height="46" rx="2" fill="#eee9df" stroke="#a77832"/><rect x="26" y="19" width="40" height="46" rx="2" fill="#f8f4ec" stroke="#c64e38"/><path d="M32 44c8-11 13-11 20 0m-10-13 3-4m-3 23v6" stroke="#316353" stroke-width="1.7" stroke-linecap="round"/></svg></div><h2>Pocket Flipbook</h2><p>Draw a tiny moving character, flip through its frames, and export a loop.</p><div class="open"><span>Open the sample flipbook</span><span>↗</span></div></a>
-<a class="card" href="./blink-twice/"><div class="cardtop"><span class="num">07 / Game</span><span class="domain">Attention</span></div><div class="motif" aria-hidden="true"><svg viewBox="0 0 80 68" fill="none"><path d="M8 35s12-18 32-18 32 18 32 18-12 18-32 18S8 35 8 35Z" stroke="#355c82" stroke-width="1.8"/><circle cx="40" cy="35" r="9" stroke="#c64e38" stroke-width="2"/><circle cx="40" cy="35" r="3" fill="#355c82"/><path d="m58 16 8-7m-4 14 11-2" stroke="#c64e38" stroke-width="2"/></svg></div><h2>Blink Twice</h2><p>Catch the one inverted eye before the field gets harder to read.</p><div class="open"><span>Take the 45-second test</span><span>↗</span></div></a>
-<a class="card" href="./strata-shift/"><div class="cardtop"><span class="num">08 / Puzzle</span><span class="domain">Geology</span></div><div class="motif" aria-hidden="true"><svg viewBox="0 0 80 68" fill="none"><path d="M9 17c13-5 21 7 34 2s20-7 28-2v11c-11-3-18 7-32 4s-21-3-30 2V17Z" fill="#d5b984" stroke="#a77832"/><path d="M9 34c9-5 17 1 30 1s21-8 32-5v12c-12-2-19 8-33 7-13-1-20-4-29 1V34Z" fill="#8f6650" stroke="#67473e"/><path d="M9 50c10-4 18 1 29 2s23-5 33-4v8H9v-6Z" fill="#557668" stroke="#316353"/></svg></div><h2>Strata Shift</h2><p>Rebuild a rock record by reading which layers came first.</p><div class="open"><span>Read the first outcrop</span><span>↗</span></div></a>
-<a class="card" href="./delta-keeper/"><div class="cardtop"><span class="num">09 / Strategy</span><span class="domain">Hydrology</span></div><div class="motif" aria-hidden="true"><svg viewBox="0 0 80 68" fill="none"><path d="M0 19c12 7 19-7 31 0s18 8 29 0 14-5 20 0M0 34c13 7 18-8 31 0s19 8 29 0 14-6 20 0M0 49c12 7 20-7 31 0s19 8 29 0 14-6 20 0" stroke="#355c82" stroke-width="2"/><path d="M42 4c-4 7-7 11-7 15a7 7 0 1 0 14 0c0-4-3-8-7-15Z" fill="#7da7a2" stroke="#316353"/></svg></div><h2>Delta Keeper</h2><p>Steer a floodplain through a season of storms with wetlands and levees.</p><div class="open"><span>Face the first storm</span><span>↗</span></div></a>
-<a class="card" href="./odds-by-hand/"><div class="cardtop"><span class="num">10 / Simulator</span><span class="domain">Probability</span></div><div class="motif" aria-hidden="true"><svg viewBox="0 0 80 68" fill="none"><path d="M7 57h67M12 52 22 38l9 7 14-25 12 19 9-10" stroke="#316353" stroke-width="1.7"/><circle cx="22" cy="38" r="3" fill="#c64e38"/><circle cx="31" cy="45" r="3" fill="#a77832"/><circle cx="45" cy="20" r="3" fill="#355c82"/><circle cx="57" cy="39" r="3" fill="#c64e38"/></svg></div><h2>Odds by Hand</h2><p>Give a probability hunch thousands of trials and see what happens.</p><div class="open"><span>Run a seeded experiment</span><span>↗</span></div></a>
-</section>
-</main>
-<footer class="wrap"><a href="https://mehditalebi.dev/projects/">Browse all projects ↗</a><b>Built with GPT-6 Luna · mehditalebi.dev</b><a href="https://github.com/mehditalebidev/gpt-6-luna-showcase">Source on GitHub ↗</a></footer>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="/"><svg aria-hidden="true" viewBox="0 0 32 32"><circle class="sun" cx="21" cy="12" r="6"/><path d="M1 28 11 14l5 6 4-4 11 12Z"/></svg>Mehdi Talebi</a>
+      <nav aria-label="Main">
+        <a href="/projects/"><svg class="icon" data-icon="projects" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg><span>Projects</span></a>
+        <a href="/showcase/" aria-current="page"><svg class="icon" data-icon="showcase" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="m12 3 1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9Z"/><path d="M19 3v3M20.5 4.5h-3M5 17v3M6.5 18.5h-3"/></svg><span>Showcase</span></a>
+        <a href="/about/"><svg class="icon" data-icon="about" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="8" r="4.5"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><span>About</span></a>
+        <span class="divider" aria-hidden="true"></span>
+        <a href="https://github.com/mehditalebidev" class="ext" rel="me"><svg class="icon" data-icon="github" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg><span>GitHub</span></a>
+        <a href="https://www.linkedin.com/in/mahdi-talebi/" class="ext" rel="me"><svg class="icon" data-icon="linkedin" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6Z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg><span>LinkedIn</span></a>
+      </nav>
+      <button class="theme-toggle" type="button" hidden><svg class="icon" data-icon="day" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg><svg class="icon" data-icon="night" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M19.5 14.5A8 8 0 0 1 9.5 4.5a8 8 0 1 0 10 10Z"/></svg></button>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero page" aria-labelledby="title">
+      <div class="orb" aria-hidden="true"></div>
+      <div class="wrap">
+        <h1 id="title">GPT 6 Luna</h1>
+        <p>Ten projects built with GPT 6 Luna, including a sound analyzer, a pocket animation studio and three games.</p>
+      </div>
+    </section>
+    <section class="wrap" id="projects" aria-labelledby="title" tabindex="-1">
+      <div class="showcase-bar">
+        <nav class="model-nav" aria-label="Model showcases">
+          <a href="/showcase/">All models</a>
+          <a href="/showcase/gemini-4-neon/">Gemini 4 Neon</a>
+          <a href="/showcase/opus-5-5/">Claude Opus 5.5</a>
+          <a href="/showcase/gpt-6-3-astra/">GPT 6.3 Astra</a>
+          <a href="/showcase/gemini-4-hydrogen/">Gemini 4 Hydrogen</a>
+          <a href="/showcase/haiku-5-5/">Haiku 5.5</a>
+          <a href="/showcase/gpt-6-luna/" aria-current="page">GPT 6 Luna</a>
+        </nav>
+        <a class="showcase-repo" href="https://github.com/mehditalebidev/gpt-6-luna-showcase">Source on GitHub <svg class="icon" data-icon="arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      </div>
+      <div class="tools">
+      <label class="search" hidden>
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+        <input type="search" aria-label="Search GPT 6 Luna projects" placeholder="Search by name or category" autocomplete="off" aria-controls="project-list">
+      </label>
+      <div class="filters" role="group" aria-label="Category" hidden>
+        <strong>Filter</strong>
+        <button aria-pressed="true">All</button>
+        <button aria-pressed="false">Tools</button>
+        <button aria-pressed="false">Explorables</button>
+        <button aria-pressed="false">Games</button>
+      </div>
+      </div>
+      <p role="status"></p>
+      <ul id="project-list" class="cards">
+      <li data-tags="Tools" data-repo="roomtone-atlas">
+        <a class="name" href="/showcase/gpt-6-luna/roomtone-atlas/">
+          <img src="/showcase/thumbs/gpt-6-luna/roomtone-atlas.jpg" alt="" width="640" height="400" >
+          <h3>Roomtone Atlas</h3>
+        </a>
+        <p>Compare the sounds of two rooms using your microphone, or try a sample signal.</p>
+        <div class="meta"><small>Acoustics · Spectrum analyzer</small>
+          <a class="source" href="https://github.com/mehditalebidev/gpt-6-luna-showcase/tree/main/showcase/gpt-6-luna/roomtone-atlas" aria-label="Roomtone Atlas source">Source</a>
+        </div>
+      </li>
+      <li data-tags="Explorables" data-repo="mothlight">
+        <a class="name" href="/showcase/gpt-6-luna/mothlight/">
+          <img src="/showcase/thumbs/gpt-6-luna/mothlight.jpg" alt="" width="640" height="400" >
+          <h3>Mothlight</h3>
+        </a>
+        <p>Look through public wildlife observations and save the species you want to spot.</p>
+        <div class="meta"><small>Wildlife · Field guide</small>
+          <a class="source" href="https://github.com/mehditalebidev/gpt-6-luna-showcase/tree/main/showcase/gpt-6-luna/mothlight" aria-label="Mothlight source">Source</a>
+        </div>
+      </li>
+      <li data-tags="Explorables" data-repo="wordwell">
+        <a class="name" href="/showcase/gpt-6-luna/wordwell/">
+          <img src="/showcase/thumbs/gpt-6-luna/wordwell.jpg" alt="" width="640" height="400" >
+          <h3>Wordwell</h3>
+        </a>
+        <p>Start with a word, follow its associations and share the path you took.</p>
+        <div class="meta"><small>Language · Word associations</small>
+          <a class="source" href="https://github.com/mehditalebidev/gpt-6-luna-showcase/tree/main/showcase/gpt-6-luna/wordwell" aria-label="Wordwell source">Source</a>
+        </div>
+      </li>
+      <li data-tags="Tools" data-repo="leaf-press">
+        <a class="name" href="/showcase/gpt-6-luna/leaf-press/">
+          <img src="/showcase/thumbs/gpt-6-luna/leaf-press.jpg" alt="" width="640" height="400" loading="lazy">
+          <h3>Leaf Press</h3>
+        </a>
+        <p>Label a plant photo and export a specimen card without uploading the image.</p>
+        <div class="meta"><small>Botany · Specimen cards</small>
+          <a class="source" href="https://github.com/mehditalebidev/gpt-6-luna-showcase/tree/main/showcase/gpt-6-luna/leaf-press" aria-label="Leaf Press source">Source</a>
+        </div>
+      </li>
+      <li data-tags="Tools" data-repo="rain-check">
+        <a class="name" href="/showcase/gpt-6-luna/rain-check/">
+          <img src="/showcase/thumbs/gpt-6-luna/rain-check.jpg" alt="" width="640" height="400" loading="lazy">
+          <h3>Rain Check</h3>
+        </a>
+        <p>Compare hourly forecasts to pick a time for an outdoor plan.</p>
+        <div class="meta"><small>Weather · Forecast planner</small>
+          <a class="source" href="https://github.com/mehditalebidev/gpt-6-luna-showcase/tree/main/showcase/gpt-6-luna/rain-check" aria-label="Rain Check source">Source</a>
+        </div>
+      </li>
+      <li data-tags="Tools" data-repo="pocket-flipbook">
+        <a class="name" href="/showcase/gpt-6-luna/pocket-flipbook/">
+          <img src="/showcase/thumbs/gpt-6-luna/pocket-flipbook.jpg" alt="" width="640" height="400" loading="lazy">
+          <h3>Pocket Flipbook</h3>
+        </a>
+        <p>Draw a few frames, play them in a loop and export your animation.</p>
+        <div class="meta"><small>Art · Animation studio</small>
+          <a class="source" href="https://github.com/mehditalebidev/gpt-6-luna-showcase/tree/main/showcase/gpt-6-luna/pocket-flipbook" aria-label="Pocket Flipbook source">Source</a>
+        </div>
+      </li>
+      <li data-tags="Games" data-repo="blink-twice">
+        <a class="name" href="/showcase/gpt-6-luna/blink-twice/">
+          <img src="/showcase/thumbs/gpt-6-luna/blink-twice.jpg" alt="" width="640" height="400" loading="lazy">
+          <h3>Blink Twice</h3>
+        </a>
+        <p>Spot the targets as distractions pile up in a 45-second round.</p>
+        <div class="meta"><small>Psychology · Attention game</small>
+          <a class="source" href="https://github.com/mehditalebidev/gpt-6-luna-showcase/tree/main/showcase/gpt-6-luna/blink-twice" aria-label="Blink Twice source">Source</a>
+        </div>
+      </li>
+      <li data-tags="Games" data-repo="strata-shift">
+        <a class="name" href="/showcase/gpt-6-luna/strata-shift/">
+          <img src="/showcase/thumbs/gpt-6-luna/strata-shift.jpg" alt="" width="640" height="400" loading="lazy">
+          <h3>Strata Shift</h3>
+        </a>
+        <p>Use clues in the rock layers to piece together their history.</p>
+        <div class="meta"><small>Geology · Logic puzzle</small>
+          <a class="source" href="https://github.com/mehditalebidev/gpt-6-luna-showcase/tree/main/showcase/gpt-6-luna/strata-shift" aria-label="Strata Shift source">Source</a>
+        </div>
+      </li>
+      <li data-tags="Games" data-repo="delta-keeper">
+        <a class="name" href="/showcase/gpt-6-luna/delta-keeper/">
+          <img src="/showcase/thumbs/gpt-6-luna/delta-keeper.jpg" alt="" width="640" height="400" loading="lazy">
+          <h3>Delta Keeper</h3>
+        </a>
+        <p>Decide where to build levees and where to let the wetland flood as storms intensify.</p>
+        <div class="meta"><small>Hydrology · Strategy game</small>
+          <a class="source" href="https://github.com/mehditalebidev/gpt-6-luna-showcase/tree/main/showcase/gpt-6-luna/delta-keeper" aria-label="Delta Keeper source">Source</a>
+        </div>
+      </li>
+      <li data-tags="Explorables" data-repo="odds-by-hand">
+        <a class="name" href="/showcase/gpt-6-luna/odds-by-hand/">
+          <img src="/showcase/thumbs/gpt-6-luna/odds-by-hand.jpg" alt="" width="640" height="400" loading="lazy">
+          <h3>Odds by Hand</h3>
+        </a>
+        <p>Test a hunch against thousands of simulated trials and download the results.</p>
+        <div class="meta"><small>Probability · Simulation</small>
+          <a class="source" href="https://github.com/mehditalebidev/gpt-6-luna-showcase/tree/main/showcase/gpt-6-luna/odds-by-hand" aria-label="Odds by Hand source">Source</a>
+        </div>
+      </li>
+      </ul>
+    </section>
+  </main>
+  <footer class="wrap"><p>The code for each project, and for <a href="https://github.com/mehditalebidev/personal-site">this site</a>, is on <a href="https://github.com/mehditalebidev" rel="me">GitHub</a>. You can also find me on <a href="https://www.linkedin.com/in/mahdi-talebi/" rel="me">LinkedIn</a> or write to <a href="mailto:mahdi.tlby@gmail.com">mahdi.tlby@gmail.com</a>.</p></footer>
 </body>
 </html>
